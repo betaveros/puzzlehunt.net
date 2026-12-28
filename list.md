@@ -14,15 +14,25 @@ Another incredibly good introductory hunt not listed below is [Colby's Curious C
 
 Start Date | "Franchise"  | Puzzlehunt | Puzzles | Metas
 -  | - | - | -: | -:
+2027-01-15 | MIT          | [2027 MIT Mystery Hunt](https://www.mitmh2027.com/)                                                                         | ? | ?
+-|---
+2026-12-31 |              | [NYE 2026: Alphabet Soup](https://puzzlehunt.azurewebsites.net/nye26/play)                                                  | 6 | 1
+2026-12-04 | EC           | [Escaped Characters](https://ecph.site/)                                                                                    | ~40? | ?
+2026-12-01 |              | [PUZZDLE Advent-ure](https://puzzdle.net/hunts/advent-ure)                                                                  | 25 | ?
+2026-11-27 | CMU          | [Meow Hunt (Fall '26)](https://puzzlehunt.club.cc.cmu.edu/hunt/31/)                                                         | 26? | 4?
+2026-11-14 | Boat         | [Puzzle Boat 13](https://pandamagazine.com/island13/)                                                                       | ~150? | ?
 2026-11-06 |              | [Ocarina of Time Fanfic but with Puzzles](https://rcveeder.net/oot/)                                                        | ? | ?
 2026-10-09 | Galactic     | [Galactic Puzzle Hunt 2026: Reunion](https://2026.galacticpuzzlehunt.com/)                                                  | ? | ?
 2026-09-05 | Halpin       | [Wheels Within Wheels](https://www.markhalpin.com/puzzles/1iamgrotti/milly.html)                                            | 11 | 1
 2026-07-31 | Paradox      | [Paradox Puzzlehunt 2](https://2026.paradoxpuzzlehunt.com/) (The Phantom Tollbooth)                                         | [12](https://2026.paradoxpuzzlehunt.com/puzzles.html) | 4
+2026-07-18 | Singapore    | [Singapore Puzzle Hunt 2026](https://www.sgpuzzlehunt.com/) (True Singapore Ghost Puzzles)                                  | [20](https://huntserver.sgpuzzlehunt.com/puzzles) | 1
 2026-07-17 | Edric        | [The 2026 Puzzle Extravaganza](https://2026extravaganza.happinessboard.com/)                                                | ? | ?
 2026-04-25 | Princeton    | [Princeton Puzzle Hunt 2026](https://puzzles.princeton.edu/hunt/3/info/)                                                    | 15 | 3
 2026-04-11 | Brown        | [Brown Puzzlehunt 2026](https://www.brownpuzzlehunt.com/) (Brown Puzzle College)                                            | 35 | 12
+2026-04-11 |              | [Alex's Enigmarch](https://enigmarch.alexirpan.com/)                                                                        | [32](https://enigmarch.alexirpan.com/round/enigmarch.html) | 1
 2026-01-16 | MIT          | [2026 MIT Mystery Hunt](https://puzzles.mit.edu/2026/) (Puzzmon)                                                            | [195?](https://puzzles.mit.edu/2026/hunt/puzzles) | 37?
 -|---
+2025-12-31 |              | [NYE 2025: Times Square](https://puzzlehunt.azurewebsites.net/nye25/play)                                                   | 9 | 1
 2025-12-12 | CMU          | [Worm Hunt (Fall '25)](https://puzzlehunt.club.cc.cmu.edu/hunt/30/)                                                         | 23 | 9
 2025-12-05 |              | [LN Hunt: Puzzlehunting in Another World with My Absurd Skills](https://ln-hunt.com/) (isekai light novels)                 | 26 | 4
 2025-12-01 | Advent       | [Advent Puzzle Hunt 2025](https://2025.adventhunt.com/) (Penguin Pandemonium)                                               | [24](https://2025.adventhunt.com/puzzles/) | 5?
@@ -32,6 +42,8 @@ Start Date | "Franchise"  | Puzzlehunt | Puzzles | Metas
 2025-07-25 | Silph        | [Silph Puzzle Hunt 2025](https://silphpuzzlehunt.com/)                                                                      | [25](https://silphpuzzlehunt.com/puzzles) | 5
 2025-07-12 | Edric        | [Edric's 2025 Truzzle Hunt](http://happinessboard.com/2025truzzlehunt/)                                                     | 32? | 5?
 2025-07-12 | Singapore    | [Singapore Puzzle Hunt 2025](https://www.sgpuzzlehunt.com/2025/) (Dune)                                                     | [17](https://huntserver.sgpuzzlehunt.com/static/2025/puzzles.html) | 4
+2025-06-07 |              | [Microsoft Puzzlehunt 24](https://puzzlehunt.azurewebsites.net/ph24/play) (PUZA Corp)                                       | 60–70 | ?
+2025-05-17 | Cruzzle      | [Puzzle Trek](https://cruzzlehunt.blogspot.com/p/puzzle-trek.html)                                                          | 16 | 2
 2025-05-03 | Princeton    | [Princeton Puzzle Hunt 2025](https://puzzles.princeton.edu/hunt/2/info/)                                                    | 12 | 4
 2025-04-12 | CMU          | [Soup Hunt (Spring '25)](https://puzzlehunt.club.cc.cmu.edu/hunt/28/)                                                       | 18 | 4
 2025-04-12 | Brown        | [Brown Puzzlehunt 2025](https://2025.brownpuzzlehunt.com/) (Brown Puzzles Cinemas)                                          | ~39 | ~18
@@ -43,7 +55,7 @@ Start Date | "Franchise"  | Puzzlehunt | Puzzles | Metas
 2024-11-08 | Vehem        | [VeheMusical](https://www.vehemhunt.com/)                                                                                   | [9](https://www.vehemhunt.com/puzzles) | 1
 2024-11-02 | CMU          | [Country Hunt (Fall '24)](https://puzzlehunt.club.cc.cmu.edu/hunt/27/)                                                      | 14 | 3
 2024-10-31 |              | [Magic Hunt](https://puzzlehuntmy.us/hunt/13-Magic-Hunt)                                                                    | 15 | 3
-2024-10-12 | EC           | [EC Puzzle Hunt 2: Enchanted Castle](https://2024.ecph.site/)                                                               | [39](https://2024.ecph.site/puzzles) | 6
+2024-10-12 | EC           | [Enchanted Castle](https://2024.ecph.site/)                                                                                 | [39](https://2024.ecph.site/puzzles) | 6
 2024-09-20 | Galactic     | [Galactic Puzzle Hunt 2024: Stargazing](https://2024.galacticpuzzlehunt.com/)                                               | 410 | 1+
 2024-09-02 | Halpin       | [Ch-Ch-Ch-Ch-Changes](https://www.markhalpin.com/puzzles/1morph/morph.html)                                                 | [11](https://www.markhalpin.com/puzzles/1morph/morphzb3.pdf) | 1
 2024-08-09 | Grand        | [Grand Hunt Digital Vol. 2](https://grandhuntdigital.com/)                                                                  | 30 | 4?
@@ -58,6 +70,7 @@ Start Date | "Franchise"  | Puzzlehunt | Puzzles | Metas
 2023-11-10 | Galactic     | [Galactic Puzzle Hunt 2023: GalactiCosmiCave](https://2023.galacticpuzzlehunt.com/)                                         | 37 | 2
 2023-11-04 | CMU          | [Magic Hunt (Fall '23)](https://puzzlehunt.club.cc.cmu.edu/hunt/24/)                                                        | 17? | 4?
 2023-10-28 | Boat         | [Puzzle Boat 10](https://www.pandamagazine.com/island10/)                                                                   | ~189? | ?
+2023-10-28 | Singapore    | [Singapore Puzzle Hunt 2023](https://sgpuzzlehunt.com/2023/) (Puzzle Rich Asians)                                           | [23](https://huntserver.sgpuzzlehunt.com/static/2023/puzzles.html) | 2
 2023-09-02 | Halpin       | [Two on the Isle](http://www.markhalpin.com/puzzles/1ALOHA/aloha.html) (Hawaiian mythology)                                 | 12 | 1
 2023-07-28 |              | [Shardhunt](https://shardhunt.com/)                                                                                         | 25 | 4
 2023-07-16 | Edric        | [Edric's 2023 DUAL Puzzle Hunt](http://happinessboard.com/2023dualpuzzlehunt/)                                              | 48? | 2?

@@ -38,6 +38,7 @@ Table | A=1 Bases | Morse | Braille | Semaphore | ASCII | Others
 [Puzzled Pint (PDF)](http://www.puzzledpint.com/files/2415/7835/9513/CodeSheet-201912.pdf) | 2, 3, 10, 16 | yes | yes | yes | | Pigpen, NATO
 [Eric Harshbarger (PDF)](http://www.ericharshbarger.org/epp/code_sheet.pdf) | 2, 10, Roman | yes | yes | yes | yes | ASL, phone, ICS flags, Scrabble, Dvorak, Dancing Man, Gold Bug; also includes digits 0–9
 [Netninja.com (PDF)](https://netninja.com/2012/12/02/moleskine-code-sheet/) | 2, 3, 8, 10, 16 | yes | yes | yes | yes | good "reverse" Morse/semaphore lookup
+[Evan Chen](https://web.evanchen.cc/upload/EvanPuzzleCodings.pdf) | 2 | yes | yes | yes | yes | NATO, ICS
 
 ### Other References
 
